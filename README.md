@@ -1,3 +1,5 @@
+📄 [View the poster (PDF)](./pprai_2026_baranski_poster.pdf)
+
 # A Multi-Level Framework for Attribute Weighting
 
 This repository contains the details and findings of the research presented as a scientific poster at the **7th Polish Conference on Artificial Intelligence (PP-RAI)** (April 20-22, 2026).
